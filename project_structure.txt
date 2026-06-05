@@ -1,0 +1,56 @@
+agentic-aicontributor/
+├── ARCHITECTURE.md              # System design (already created)
+├── README.md                    # Setup & run instructions
+├── pyproject.toml               # Python project config
+├── requirements.txt             # Dependencies
+├── .env.example                 # Environment variables template
+├── .gitignore                   # Git ignore rules
+│
+├── src/
+│   ├── __init__.py
+│   ├── main.py                  # Entry point
+│   ├── config.py                # Configuration & env vars
+│   ├── logger.py                # Logging setup
+│   │
+│   ├── phases/
+│   │   ├── __init__.py
+│   │   ├── phase0_preflight.py  # Phase 0: Pre-flight checks
+│   │   ├── phase1_indexing.py   # Phase 1: Repository indexing
+│   │   ├── phase2_retrieval.py  # Phase 2: Issue retrieval (TBD)
+│   │   ├── phase3_modification.py # Phase 3: Code modification (TBD)
+│   │   ├── phase4_verification.py # Phase 4: Verification loop (TBD)
+│   │   ├── phase5_finalization.py # Phase 5: PR generation (TBD)
+│   │   └── phase6_cleanup.py     # Phase 6: Cleanup (TBD)
+│   │
+│   ├── utils/
+│   │   ├── __init__.py
+│   │   ├── git_utils.py         # Git operations
+│   │   ├── file_utils.py        # File I/O utilities
+│   │   ├── diff_parser.py       # SEARCH/REPLACE parsing
+│   │   └── process_utils.py     # Command execution
+│   │
+│   ├── models/
+│   │   ├── __init__.py
+│   │   ├── data_structures.py   # FileChunk, IndexEntry, etc.
+│   │   └── issue.py             # Issue representation
+│   │
+│   └── indexer/
+│       ├── __init__.py
+│       └── repository_indexer.py # In-memory indexing logic
+│
+├── tests/
+│   ├── __init__.py
+│   ├── test_phase0.py           # Tests for Phase 0
+│   ├── test_phase1.py           # Tests for Phase 1
+│   ├── conftest.py              # Pytest fixtures
+│   └── fixtures/
+│       ├── test_go_file.go      # Sample Go file for testing
+│       └── test_go_file_test.go # Sample test file
+│
+├── scripts/
+│   ├── setup.sh                 # Development setup
+│   ├── run.sh                   # Run the system
+│   └── test_harness.py          # 5 historical gin issues
+│
+└── logs/
+    └── .gitkeep
